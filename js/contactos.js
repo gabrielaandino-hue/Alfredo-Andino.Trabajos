@@ -13,7 +13,7 @@ function configurarContacto() {
         return;
     }
 
-    boton.href = `https://wa.me/${72411254}?text=${encodeURIComponent(MENSAJE)}`;
+    boton.href = `https://wa.me/${78210057}?text=${encodeURIComponent(MENSAJE)}`;
     boton.target = "_blank";
     boton.rel = "noopener";
 }
